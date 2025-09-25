@@ -104,5 +104,5 @@ def signup_for_activity(activity_name: str, email: str):
     # Add student
     # Validate student is not already signed up
     if email in activity["participants"]:
-    activity["participants"].append(email)
+        activity["participants"].append(email)
     return {"message": f"Signed up {email} for {activity_name}"}
